@@ -7,7 +7,7 @@ This project implements a highly available and scalable three-tier web applicati
 
 ## Architecture Diagram
 
-![](https://github.com/Kishor-Bibin/Highly-Available-Three-Tier-Web-Application-on-AWS-/blob/695e40e15298ff396d6abad74e0b09599d88f4a9/Images/Three-tier-Architecture%20Diagram.png)
+![](https://github.com/Vaibhavn45/Highly-Available-Three-Tier-Web-Application-on-AWS/blob/695e40e15298ff396d6abad74e0b09599d88f4a9/Images/Three-tier-Architecture%20Diagram.png)
 
 ## Prerequisites
 
@@ -27,8 +27,8 @@ To deploy this project, follow these steps:
 Open Git Bash
 
 ```bash
-git clone https://github.com/aws-samples/aws-three-tier-web-architecture-workshop.git
-cd aws-three-tier-web-architecture-workshop
+git clone https://github.com/aws-samples/aws-three-tier-web-architecture-workshop.git aws-workshop
+cd aws-workshop
 ```
 This repo contains all the nesessary app code 
 
@@ -36,19 +36,16 @@ This repo contains all the nesessary app code
 
 #### 1.1. Create a VPC
 - Create a **VPC** to isolate resources with a CIDR block of 10.0.0.0/16.
-![](https://github.com/Kishor-Bibin/Highly-Available-Three-Tier-Web-Application-on-AWS-/blob/4d658c2d7afde140e05783a63ba72d843ff741d9/Images/vpc-create.png)
-
+![](https://github.com/Vaibhavn45/Highly-Available-Three-Tier-Web-Application-on-AWS/blob/695e40e15298ff396d6abad74e0b09599d88f4a9/Images/Three-tier-Architecture%20Diagram.png)
 
 #### 1.2. Create Subnets
-- Create **public subnets** for web servers and **private subnets** for the application and database servers in multiple Availability Zones.
-  ![](https://github.com/Kishor-Bibin/Highly-Available-Three-Tier-Web-Application-on-AWS-/blob/4d658c2d7afde140e05783a63ba72d843ff741d9/Images/Subnet-create.png)
-
+- Create **public subnets** for web servers and **private subnets** for the application and database servers in multiple Availability Zones.  
+![](https://github.com/Vaibhavn45/Highly-Available-Three-Tier-Web-Application-on-AWS/blob/695e40e15298ff396d6abad74e0b09599d88f4a9/Images/Three-tier-Architecture%20Diagram.png)
 #### 1.3. Create Internet Gateway and NAT Gateway
 - Create an **Internet Gateway** for public-facing web servers and attact it to the VPC created before.
-  ![](https://github.com/Kishor-Bibin/Highly-Available-Three-Tier-Web-Application-on-AWS-/blob/4d658c2d7afde140e05783a63ba72d843ff741d9/Images/IGW-create.png)
+![](https://github.com/Vaibhavn45/Highly-Available-Three-Tier-Web-Application-on-AWS/blob/695e40e15298ff396d6abad74e0b09599d88f4a9/Images/Three-tier-Architecture%20Diagram.png)
 - Create **NAT Gateway** in a public subnet to allow private instances to access the internet.
-![](https://github.com/Kishor-Bibin/Highly-Available-Three-Tier-Web-Application-on-AWS-/blob/4d658c2d7afde140e05783a63ba72d843ff741d9/Images/NAT-gateway%20create.png)  
-
+![](https://github.com/Vaibhavn45/Highly-Available-Three-Tier-Web-Application-on-AWS/blob/695e40e15298ff396d6abad74e0b09599d88f4a9/Images/Three-tier-Architecture%20Diagram.png)
 
 #### 1.4. Configure Routing Tables
 
